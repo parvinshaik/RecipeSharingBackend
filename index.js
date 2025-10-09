@@ -7,7 +7,8 @@ const dotenv = require("dotenv");
 dotenv.config();
 const router = express.Router();
 app.use(cors({
-  origin: 'http://localhost:3000',
+  //origin: 'http://localhost:3000',
+  origin: 'recipe-sharing-frontend-iota.vercel.app',
   credentials: true
 }));
 
